@@ -1,0 +1,82 @@
+{
+  "appTitle": "Palmetto Civic Translator",
+  "appTagline": "Clear, plain-language summaries of local public meetings across Columbia, Greenville, and all 46 South Carolina counties.",
+  "skipToMain": "Skip to agenda items",
+  "languageToggleLabel": "Choose language",
+  "languageEnglish": "English",
+  "languageSpanish": "Español",
+  "howDataWorksBtn": "How This Data Works",
+  "regionNavLabel": "Filter by South Carolina region",
+  "regions": {
+    "All": "All Regions",
+    "Upstate": "Upstate",
+    "Midlands": "Midlands",
+    "Pee Dee": "Pee Dee",
+    "Lowcountry": "Lowcountry"
+  },
+  "filtersHeading": "Filter Agenda Items",
+  "jurisdictionLabel": "City or County",
+  "allJurisdictions": "All cities & counties",
+  "allInRegion": "All in {region}",
+  "neighborhoodsLabel": "Neighborhoods & Communities",
+  "topicsLabel": "Topics",
+  "topicNames": {
+    "Zoning": "Zoning",
+    "Affordable Housing": "Affordable Housing",
+    "Transit": "Transit",
+    "Public Safety": "Public Safety",
+    "Neighborhood Grants": "Neighborhood Grants"
+  },
+  "clearFilters": "Clear filters",
+  "showingCount": "Showing {count} of {total} agenda items",
+  "loadingAgendas": "Loading local meeting agendas...",
+  "noResultsTitle": "No agenda items match your filters",
+  "noResultsBody": "Try clearing a neighborhood or topic filter, or switch to All Regions.",
+  "feedBannerLive": "Data source: SC_Civic_Agenda_Feed (Live Google Sheet)",
+  "feedBannerFallback": "Data source: Local backup file (sample-agendas.json) — live feed could not be reached",
+  "lastUpdatedLabel": "Last updated:",
+  "card": {
+    "meetingDate": "Meeting date",
+    "bodyLabel": "Decision body",
+    "neighborhoods": "Neighborhoods",
+    "prosConsHeading": "Key trade-offs & considerations",
+    "officialSource": "Official agenda source",
+    "draftComment": "Draft Public Comment",
+    "draftCommentAria": "Draft public comment email about {title} on {date}",
+    "openCommentForm": "Open Public Comment Form",
+    "openCommentFormAria": "Open official public comment form for {title} on {date} (opens external government portal in a new tab)",
+    "commentPortalHint": "Opens an external official government portal in a new tab.",
+    "noEmailNotice": "No public comment email or portal listed for this item."
+  },
+  "mailto": {
+    "subjectPrefix": "Public Comment:",
+    "greeting": "Dear Members of the",
+    "opening": "I am a local resident writing to share my comment on the agenda item below:",
+    "itemLabel": "Agenda Item:",
+    "dateLabel": "Meeting Date:",
+    "commentPrompt": "[Write your thoughts, questions, or personal experience here.]",
+    "closing": "Thank you for your time and service to our community.",
+    "signOff": "Sincerely,",
+    "namePlaceholder": "[Your Name and Neighborhood]"
+  },
+  "modal": {
+    "title": "How This Data Works",
+    "close": "Close dialog",
+    "processHeading": "Two-Tier Weekly Ingestion & Plain-Language Review",
+    "processBody": "Local civic editors review official South Carolina agendas each week and rewrite complex legal wording into plain English and Spanish at a 7th-to-8th-grade reading level.",
+    "tier1Heading": "Tier 1 — Direct Municipal & County Council Portals",
+    "tier1Body": "Weekly pulls from Columbia CivicClerk, Richland County, Lexington County, City of Greenville, Greenville County Govinity, Charleston County, and Horry County.",
+    "tier2Heading": "Tier 2 — Statewide Legal & Public Hearing Notices",
+    "tier2Body": "Public hearing notices on SCPublicNotices.com cover remaining rural counties across South Carolina and are audited against the SCAC Clerks to County Council Directory.",
+    "scPublicNoticesLink": "SCPublicNotices.com — Statewide Legal & Public Hearing Notices",
+    "scacDirectoryLink": "SCAC — Clerks to County Council Directory",
+    "portalsHeading": "Official Portals by Region",
+    "portalsBody": "Always check the official government portal for full packet PDFs, room numbers, and last-minute schedule changes:",
+    "statusHeading": "Current Feed Status",
+    "privacyNote": "Privacy pledge: This tool does not collect your name, email, or location. Only your English/Spanish language choice is saved in your browser."
+  },
+  "footer": {
+    "sourceNote": "Built for South Carolina residents. Official records belong to participating municipalities and all 46 South Carolina counties.",
+    "accessibilityNote": "Designed for keyboard navigation, screen readers, and WCAG 2.1 AA contrast."
+  }
+}

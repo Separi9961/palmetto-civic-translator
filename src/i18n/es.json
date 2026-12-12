@@ -1,0 +1,82 @@
+{
+  "appTitle": "Traductor Cívico Palmetto",
+  "appTagline": "Resúmenes claros y sencillos de las reuniones públicas locales en Columbia, Greenville y los 46 condados de Carolina del Sur.",
+  "skipToMain": "Ir a los temas de la agenda",
+  "languageToggleLabel": "Elegir idioma",
+  "languageEnglish": "English",
+  "languageSpanish": "Español",
+  "howDataWorksBtn": "Cómo funcionan estos datos",
+  "regionNavLabel": "Filtrar por región de Carolina del Sur",
+  "regions": {
+    "All": "Todas las regiones",
+    "Upstate": "Upstate",
+    "Midlands": "Midlands",
+    "Pee Dee": "Pee Dee",
+    "Lowcountry": "Lowcountry"
+  },
+  "filtersHeading": "Filtrar temas de la agenda",
+  "jurisdictionLabel": "Ciudad o condado",
+  "allJurisdictions": "Todas las ciudades y condados",
+  "allInRegion": "Todos en {region}",
+  "neighborhoodsLabel": "Vecindarios y comunidades",
+  "topicsLabel": "Temas",
+  "topicNames": {
+    "Zoning": "Zonificación",
+    "Affordable Housing": "Vivienda asequible",
+    "Transit": "Transporte",
+    "Public Safety": "Seguridad pública",
+    "Neighborhood Grants": "Subvenciones vecinales"
+  },
+  "clearFilters": "Limpiar filtros",
+  "showingCount": "Mostrando {count} de {total} temas de la agenda",
+  "loadingAgendas": "Cargando las agendas de reuniones locales...",
+  "noResultsTitle": "Ningún tema coincide con sus filtros",
+  "noResultsBody": "Intente quitar un filtro de vecindario o tema, o seleccione Todas las regiones.",
+  "feedBannerLive": "Fuente de datos: SC_Civic_Agenda_Feed (Hoja de cálculo en vivo)",
+  "feedBannerFallback": "Fuente de datos: Archivo local de respaldo (sample-agendas.json) — no se pudo conectar con la fuente en vivo",
+  "lastUpdatedLabel": "Última actualización:",
+  "card": {
+    "meetingDate": "Fecha de la reunión",
+    "bodyLabel": "Junta o concejo",
+    "neighborhoods": "Vecindarios",
+    "prosConsHeading": "Puntos a favor y aspectos clave",
+    "officialSource": "Fuente oficial de la agenda",
+    "draftComment": "Redactar comentario público",
+    "draftCommentAria": "Redactar correo de comentario público sobre {title} el {date}",
+    "openCommentForm": "Abrir formulario de comentario público",
+    "openCommentFormAria": "Abrir el formulario oficial de comentario público sobre {title} el {date} (abre un portal oficial externo en una pestaña nueva)",
+    "commentPortalHint": "Abre un portal oficial externo del gobierno en una pestaña nueva.",
+    "noEmailNotice": "No hay correo ni portal de comentario público disponible para este tema."
+  },
+  "mailto": {
+    "subjectPrefix": "Public Comment:",
+    "greeting": "Estimados miembros de",
+    "opening": "Soy residente local y les escribo para compartir mi comentario sobre el siguiente tema de la agenda:",
+    "itemLabel": "Tema de la agenda:",
+    "dateLabel": "Fecha de la reunión:",
+    "commentPrompt": "[Escriba aquí sus ideas, preguntas o experiencia personal.]",
+    "closing": "Gracias por su tiempo y servicio a nuestra comunidad.",
+    "signOff": "Atentamente,",
+    "namePlaceholder": "[Su nombre y vecindario]"
+  },
+  "modal": {
+    "title": "Cómo funcionan estos datos",
+    "close": "Cerrar ventana",
+    "processHeading": "Recopilación semanal en dos niveles y lenguaje sencillo",
+    "processBody": "Editores cívicos locales revisan cada semana las agendas oficiales de Carolina del Sur y reescriben los términos legales en inglés y español sencillos de nivel escolar.",
+    "tier1Heading": "Nivel 1 — Portales directos municipales y de condados",
+    "tier1Body": "Consultas semanales directas en CivicClerk de Columbia, Condado de Richland, Condado de Lexington, Ciudad de Greenville, Govinity del Condado de Greenville, Condado de Charleston y Condado de Horry.",
+    "tier2Heading": "Nivel 2 — Avisos legales y audiencias públicas estatales",
+    "tier2Body": "Los avisos públicos en SCPublicNotices.com cubren los condados rurales restantes y se verifican con el Directorio de Secretarios del Concejo de SCAC.",
+    "scPublicNoticesLink": "SCPublicNotices.com — Avisos legales y audiencias en todo el estado",
+    "scacDirectoryLink": "SCAC — Directorio de secretarios de concejos de condado",
+    "portalsHeading": "Portales oficiales por región",
+    "portalsBody": "Consulte siempre el portal oficial del gobierno para ver los documentos completos, el número de sala y cambios de horario de última hora:",
+    "statusHeading": "Estado actual de los datos",
+    "privacyNote": "Compromiso de privacidad: Esta herramienta no recopila su nombre, correo electrónico ni ubicación. Solo se guarda en su navegador su preferencia de idioma inglés o español."
+  },
+  "footer": {
+    "sourceNote": "Creado para residentes de Carolina del Sur. Los registros oficiales pertenecen a los municipios participantes y a los 46 condados de Carolina del Sur.",
+    "accessibilityNote": "Diseñado para navegación con teclado, lectores de pantalla y contraste WCAG 2.1 AA."
+  }
+}

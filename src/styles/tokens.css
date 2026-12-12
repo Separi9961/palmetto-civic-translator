@@ -1,0 +1,48 @@
+:root {
+  /* Surfaces */
+  --bg-canvas: #faf7f0;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1ece1;
+  --bg-header: #13294b;
+  --bg-header-elevated: #1c3a66;
+  --bg-pill-pine: #e8f3ee;
+  --bg-pill-indigo: #e9eff8;
+  --bg-pill-brick: #faece8;
+  --bg-pill-teal: #e5f3f6;
+
+  /* Typography & Ink (all >= 4.5:1 on paired surfaces) */
+  --ink-primary: #13294b;
+  --ink-secondary: #3b4859;
+  --ink-on-dark: #ffffff;
+  --ink-on-dark-muted: #e6edf7;
+  --ink-pine: #154734;
+  --ink-brick: #8f2d19;
+  --ink-teal: #0d414f;
+
+  /* Brand & Interactive Accents */
+  --accent-brick: #9e331e;
+  --accent-brick-hover: #7d2615;
+  --accent-pine: #1a563e;
+  --accent-indigo: #13294b;
+  --accent-teal: #0f4c5c;
+
+  /* Borders & Focus */
+  --border-subtle: #cfc8b8;
+  --border-strong: #5b6573;
+  --focus-ring-light: #0a4a8f;
+  --focus-ring-dark: #fcd34d;
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', Roboto, sans-serif;
+
+  /* Radii & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+  --shadow-card: 0 2px 10px rgba(19, 41, 75, 0.06);
+  --shadow-card-hover: 0 8px 22px rgba(19, 41, 75, 0.11);
+  --shadow-modal: 0 20px 50px rgba(10, 22, 42, 0.35);
+}
