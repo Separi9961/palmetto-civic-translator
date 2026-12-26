@@ -2,7 +2,7 @@
 
 **By the people, for the people:** A mobile-first, bilingual (English/Spanish) civic web application that translates South Carolina municipal and county council agendas into plain-language summaries so residents can track local votes and submit public comments in under a minute.
 
-🔗 **Live App:** `[https://your-app.vercel.app]`  
+🔗 **Live App:** `https://palmetto-civic-translator.vercel.app/`  
 📄 **Governance Specs:** [`AGENTS.md`](./AGENTS.md) · [`SPEC.md`](./SPEC.md)
 
 ---
